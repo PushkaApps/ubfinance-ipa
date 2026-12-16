@@ -11,7 +11,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://github.com/Sergio55155/ubfinance-ipa/releases/download/v5.16.6/UBFinance.5.16.6.ipa</string>
+					<string>https://github.com/PushkaApps/ubfinance-ipa/releases/download/v5.16.6/UBFinance.5.16.6.ipa</string>
 				</dict>
 				<dict>
 					<key>kind</key>
@@ -19,7 +19,7 @@
 					<key>needs-shine</key>
 					<false/>
 					<key>url</key>
-					<string>https://sergio55155.github.io/ubfinance-ipa/icon.png</string>
+					<string>https://pushkaapps.github.io/ubfinance-ipa/icon.png</string>
 				</dict>
 				<dict>
 					<key>kind</key>
@@ -27,7 +27,7 @@
 					<key>needs-shine</key>
 					<false/>
 					<key>url</key>
-					<string>https://sergio55155.github.io/ubfinance-ipa/icon.png</string>
+					<string>https://pushkaapps.github.io/ubfinance-ipa/icon.png</string>
 				</dict>
 			</array>
 			<key>metadata</key>
